@@ -1,0 +1,7 @@
+*.tsbuildinfo
+.claude
+.next
+.tools
+.vercel
+next-env.d.ts
+node_modules

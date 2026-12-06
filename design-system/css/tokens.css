@@ -1,0 +1,101 @@
+/* Ripple Swim Club — generated from tokens.json by scripts/build-tokens.mjs. Don't edit by hand. */
+:root {
+  color-scheme: light;
+
+  /* color */
+  --pool: #0d4f7a;
+  --pool-deep: #083452;
+  --pool-mid: #0e6a9e;
+  --pool-shade: rgba(8, 52, 82, 0.42);
+  --aqua: #5bd3e0;
+  --aqua-soft: #e3f6f9;
+  --aqua-ink: #0b4a5a;
+  --sun: #ff8a3d;
+  --sun-hover: #f57a2a;
+  --sun-soft: #ffe7d6;
+  --sun-ink: #6b3a12;
+  --promo-bg: #fff1e6;
+  --promo-line: #ffc79e;
+  --teaser-bg: #fffbf7;
+  --teaser-line: #ffb27a;
+  --low-bg: #ffe3cf;
+  --low-ink: #7a3a0c;
+  --ink: #0b2236;
+  --muted: #4b6274;
+  --line: #d6e3ec;
+  --bg: #f2f7fa;
+  --card: #ffffff;
+  --hero-text: #dceff6;
+  --ok: #0e7a4a;
+  --ok-soft: #ddf3e8;
+  --ok-ink: #0b5c38;
+  --err: #b42318;
+  --err-soft: #fef3f2;
+  --err-line: #f3b4ae;
+  --err-title: #8a1c12;
+  --err-ink: #5a1a12;
+  --off: #c9d7e2;
+  --off-ink: #3e5466;
+  --full-bg: #eef3f7;
+  --full-line: #b9cbd8;
+  --soon-bg: #e6edf2;
+  --skeleton-a: #e2ecf2;
+  --skeleton-b: #f5f9fb;
+
+  /* spacing */
+  --space-4: 4px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-14: 14px;
+  --space-16: 16px;
+  --space-22: 22px;
+  --space-30: 30px;
+  --space-36: 36px;
+
+  /* radius */
+  --radius-bar: 3px;
+  --radius-sm: 10px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+  --radius-xl: 16px;
+  --radius-2xl: 18px;
+  --radius-pill: 999px;
+  --radius-round: 50%;
+
+  /* size */
+  --tap-min: 44px;
+  --control-md: 50px;
+  --control-method: 52px;
+  --control-lg: 54px;
+  --chip-min: 64px;
+  --app-max: 480px;
+
+  /* shadow */
+  --shadow-edge: 0 0 0 1px #d6e3ec;
+
+  /* type: families */
+  --font-display: "Space Grotesk", Inter, system-ui, sans-serif;
+  --font-body: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* type: styles (use as `font: var(--text-…)`) */
+  --text-ticket-time: 700 36px/1 var(--font-display);
+  --text-hero-title: 700 34px/1.08 var(--font-display);
+  --text-confirm-title: 700 32px/1.45 var(--font-display);
+  --text-time-chip: 700 27px/1.1 var(--font-display);
+  --text-figure: 700 26px/1.45 var(--font-display);
+  --text-title: 700 22px/1.45 var(--font-display);
+  --text-badge: 700 21px/1.45 var(--font-display);
+  --text-card-title: 700 19px/1.45 var(--font-display);
+  --text-header: 700 18px/1.45 var(--font-display);
+  --text-button: 700 17px/1.45 var(--font-body);
+  --text-section-heading: 700 17px/1.45 var(--font-body);
+  --text-body: 400 16px/1.45 var(--font-body);
+  --text-body-sm: 400 15px/1.45 var(--font-body);
+  --text-label: 600 14px/1.45 var(--font-body);
+  --text-caption: 400 14px/1.45 var(--font-body);
+  --text-pill: 700 13px/1.45 var(--font-body);
+  --text-tag: 700 12px/1.45 var(--font-body);
+  --text-step: 400 12px/1.45 var(--font-body);
+}

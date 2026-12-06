@@ -1,0 +1,33 @@
+/* App-level additions on top of design-system/css. Everything uses the design tokens. */
+html { -webkit-text-size-adjust: 100%; }
+body { min-height: 100dvh; }
+a { color: inherit; }
+.top { top: 0; padding-top: max(10px, env(safe-area-inset-top, 0px)); }
+.top h1 { margin: 0; }
+.icon-btn { color: var(--ink); text-decoration: none; }
+.screen { flex: 1; display: flex; flex-direction: column; gap: var(--space-16); padding-block: var(--space-16) var(--space-22); }
+.screen.pick { gap: var(--space-22); }
+.sec h2 { margin: 0 0 var(--space-10); }
+.stack h2, .stack h3 { margin: 0; }
+.hero { padding-top: max(var(--space-22), env(safe-area-inset-top, 0px)); }
+.title { font-family: var(--font-display); font-weight: 700; font-size: 22px; }
+.chip b { font-size: 15px; }
+.chip .price { font-size: 14px; font-weight: 600; margin-top: var(--space-4); }
+.teaser { font: inherit; font-size: 14px; color: var(--ink); cursor: pointer; }
+.btn-ghost { text-decoration: none; }
+.foot { font-size: 14px; color: var(--muted); text-align: center; padding-bottom: var(--space-16); }
+
+/* Confirmation toast */
+.toast {
+  position: fixed; z-index: 20; left: 50%; top: max(12px, env(safe-area-inset-top, 0px));
+  width: min(calc(100% - 24px), calc(var(--app-max) - 24px));
+  transform: translate(-50%, -140%); transition: transform .35s cubic-bezier(.2,.9,.3,1.2);
+  display: flex; align-items: center; gap: var(--space-12);
+  background: var(--ink); color: var(--card); border-radius: var(--radius-xl); padding: 12px 10px 12px 14px;
+  font-size: 15px;
+}
+.toast.in { transform: translate(-50%, 0); }
+.toast-ic { width: 32px; height: 32px; flex-shrink: 0; border-radius: var(--radius-round); background: var(--ok); display: grid; place-items: center; }
+.toast-d { font-size: 13px; color: var(--hero-text); }
+.toast-x { margin-left: auto; width: var(--tap-min); height: var(--tap-min); border: 0; background: none; color: var(--card); font-size: 24px; line-height: 1; flex-shrink: 0; }
+@media (prefers-reduced-motion: reduce) { .toast { transition: none; } }
