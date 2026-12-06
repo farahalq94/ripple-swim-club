@@ -5,6 +5,10 @@ Styled entirely by the design system in [design-system/](design-system/HANDOFF.m
 
 **Demo only:** no database, no accounts, no real payments. Seasons, prices and seats live in `lib/data.ts`; the booking is kept in the browser tab (sessionStorage) until you press Done.
 
+## Live site
+
+https://ripple-swim-club-five.vercel.app — every push to `main` deploys there automatically (Vercel is connected to this repo).
+
 ## Run it
 
 ```bash
